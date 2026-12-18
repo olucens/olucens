@@ -1,37 +1,36 @@
-# Oleksandr Kuzmin
+## Oleksandr Kuzmin
 
-**Backend Engineer** · Node.js / NestJS / TypeScript · C/C++ systems · Berlin 
+Systems, containers & web — **42 Berlin** · Berlin, DE  
+Currently digging deeper into Linux infrastructure, Docker, Terraform & Ansible.
 
-## About
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,bash,cpp,c,ts,nextjs,git,githubactions&perline=10" alt="Tech Stack" />
+</p>
 
-I build backend systems end-to-end — from low-level C/C++ (HTTP servers, Unix shells
-written from scratch at 42 Berlin) to production-grade TypeScript APIs with NestJS,
-PostgreSQL, and Docker.
+---
 
-That range is the point: understanding sockets, memory, and the event loop at the C
-level makes me a sharper Node.js engineer. Before software I ran construction projects
-under hard deadlines — coordinating teams, thinking in systems, shipping under pressure.
-I bring that same precision to code.
+## Dashboard
 
-## Tech Stack
+<p align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=olucens&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olucens&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&langs_count=6" alt="Top Languages" />
+</p>
 
-**Backend:** Node.js · NestJS · Express · REST API · JWT/RBAC · PostgreSQL · Prisma · MongoDB
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=olucens&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Activity Graph" />
+</p>
 
-**Systems:** C · C++ ·
+---
 
-**Infra:** Docker · Docker Compose · GitHub Actions · CI/CD · Linux
+## Worth Looking At
 
-**Frontend:** React · Angular · Next.js · SCSS
+- **[42-Inception](https://github.com/olucens/42-Inception)** — Multi-container Linux stack from custom Dockerfiles (NGINX/TLS, PHP-FPM, MariaDB)
+- **[42-webserv](https://github.com/olucens/42-webserv)** — Non-blocking HTTP/1.1 web server in C++98 (`epoll/select`, zero external libs)
+- **[minishell](https://github.com/olucens/minishell)** — Unix shell from scratch in C (pipes, signals, process forking)
+- **ft_transcendence** — 4-person capstone: building management & blockchain voting platform (Next.js SSR/BFF, GDPR, NGINX/WAF/ELK)
 
-**Tools:** Git · Swagger/OpenAPI · Jest · Vitest
+---
 
-## Selected Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Webserv](https://github.com/olucens/42-webserv)** | nginx-like HTTP/1.1 server built from scratch — non-blocking I/O with epoll, raw TCP sockets, CGI, zero external libs. | C++98 |
-| **[RESTful Backend Service](https://github.com/olucens/nodejs2025Q4-service)** | Production-style media-library API: JWT auth with refresh-token rotation, Swagger docs, E2E + unit tests, Dockerized. | NestJS · PostgreSQL · Docker |
-| **[cub3d](https://github.com/olucens/cub3d)** | Raycasting 3D engine (Wolfenstein-style) — textures, collision, real-time rendering. | C |
-| **[Minishell](https://github.com/olucens/minishell)** | POSIX shell: command parsing, pipes, redirections, signal handling, env vars. | C |
+[LinkedIn](https://www.linkedin.com/in/oleksandr-kuzmin-swe) · [Email](mailto:oleksandr.kuzmin.swe@gmail.com)
 
 
