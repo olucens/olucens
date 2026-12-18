@@ -16,10 +16,6 @@ Currently digging deeper into Linux infrastructure, Docker, Terraform & Ansible.
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olucens&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&langs_count=6" alt="Top Languages" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=olucens&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Activity Graph" />
-</p>
-
 ---
 
 ## Worth Looking At
